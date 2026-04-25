@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="testNGdemo.TestScenario3"/>
+      <class name="testNGdemo.TestScenario2"/>
+      <class name="org.xyz.auto.sd.ElementStateDemo"/>
+      <class name="testNGdemo.TestScenario7"/>
+      <class name="org.xyz.auto.sd.FirstAutomation"/>
+      <class name="testNGdemo.TestScenario6"/>
+      <class name="testNGdemo.TestScenario"/>
+      <class name="testNGdemo.TestScenario5"/>
+      <class name="org.xyz.auto.sd.WenElementsDemo"/>
+      <class name="testNGdemo.TestScenario4"/>
+      <class name="testNGdemo.TestScenario9"/>
+      <class name="testNGdemo.TestScenario8"/>
+      <class name="org.xyz.auto.sd.DifferentControl"/>
+      <class name="org.xyz.auto.sd.CalendarDemos"/>
+      <class name="org.xyz.auto.sd.FetchData_Runtime"/>
+      <class name="org.wipro.automation.autoex.utilities.CaptureScreenshot"/>
+      <class name="org.xyz.auto.sd.HandleKBMOuseWindows"/>
+      <class name="testNGdemo.TestScenario10"/>
+      <class name="org.wipro.automation.autoex.testcases.RegistrationScenario"/>
+      <class name="org.wipro.automation.autoex.testcases.LoginScenario"/>
+      <class name="org.xyz.auto.sd.CaptureScreenshot"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
